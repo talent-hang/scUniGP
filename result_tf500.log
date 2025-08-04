@@ -1,0 +1,7 @@
+==== Results for /home/lihang/scGEPTF/scUniGP/Data_processing/Dataspilt/Specific/mESC/TFs_500 ====
+Final Results:
+Average val AUROC: 0.932 | Best val AUROC: 0.936
+Average val AUPRC: 0.867 | Best val AUPRC: 0.875
+Average test AUROC: 0.933 | Best test AUROC: 0.938
+Average test AUPRC: 0.871 | Best test AUPRC: 0.880
+
